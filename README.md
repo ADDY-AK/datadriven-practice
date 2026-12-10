@@ -1,2 +1,17 @@
-# datadriven-practice
-Scored data engineering practice from datadriven.io
+# global_vale_3176's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-09 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
