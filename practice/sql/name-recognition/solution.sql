@@ -1,4 +1,10 @@
-SELECT DISTINCT
+WITH top_services AS (
+    SELECT DISTINCT svc_name
+    FROM svc_health
+    ORDER BY svc_name ASC
+    LIMIT 10
+)
+SELECT 
     svc_name,
     CASE 
         WHEN LOWER(svc_name) LIKE '%api%' THEN 'api_service'
@@ -9,7 +15,6 @@ SELECT DISTINCT
         ELSE 'other'
     END AS category
 FROM 
-    svc_health
+    top_services
 ORDER BY 
-    svc_name ASC
-LIMIT 10;
+    svc_name ASC;
