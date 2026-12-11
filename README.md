@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-11 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-12-10 |
 | [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-12-10 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-10 |
