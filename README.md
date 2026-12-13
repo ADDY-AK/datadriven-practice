@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-12-13 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-13 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-11 |
 | [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-11 |
