@@ -1,1 +1,5 @@
-select distinct amount from (select amount, dense_rank() over (order by amount desc) as ranking from cloud_costs where amount is not null) where ranking = 2;
+SELECT DISTINCT amount
+FROM cloud_costs
+WHERE amount IS NOT NULL
+ORDER BY amount DESC
+LIMIT 1 OFFSET 1;
