@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Medium | 2026-12-19 |
 | [Active Token Owners in 2026](./practice/spark/active-token-owners-in-year) | Spark | Easy | 2026-12-18 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-18 |
 | [Between the Spaces](./practice/spark/between-the-spaces) | Spark | Medium | 2026-12-16 |
