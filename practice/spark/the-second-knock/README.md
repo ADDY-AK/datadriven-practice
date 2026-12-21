@@ -1,6 +1,6 @@
 # The Second Knock
 
-[Spark · Hard · on DataDriven](https://datadriven.io/problems/the_second_knock)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/the_second_knock)
 
 ## How it went
 

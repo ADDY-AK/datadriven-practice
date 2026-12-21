@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [Trim Search Terms Left](./practice/spark/trim-search-terms-left) | Spark | Easy | 2026-12-16 |
 | [Trim Search Terms Left](./practice/sql/trim-search-terms-left) | SQL | Easy | 2026-12-16 |
 | [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-12-14 |
-| [The Second Knock](./practice/spark/the-second-knock) | Spark | Hard | 2026-12-14 |
+| [The Second Knock](./practice/spark/the-second-knock) | Spark | Medium | 2026-12-14 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-14 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-12-13 |
 | [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-13 |
