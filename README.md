@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-16 |
 | [Before the First Word](./practice/spark/before-the-first-word) | Spark | Easy | 2026-12-16 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-16 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-12-14 |
+| [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-14 |
 | [The Second Knock](./practice/spark/the-second-knock) | Spark | Medium | 2026-12-14 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-14 |
 | [A Low Bar](./practice/spark/a-low-bar) | Spark | Easy | 2026-12-13 |
