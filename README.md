@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-11 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-11 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-12-10 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-12-10 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-12-10 |
 | [Price Rank](./practice/sql/price-rank) | SQL | Easy | 2026-12-10 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-10 |
 | [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-12-09 |
