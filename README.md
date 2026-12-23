@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Second Highest Cloud Cost](./practice/sql/second-highest-cloud-cost) | SQL | Medium | 2026-12-19 |
+| [Heir Apparent](./practice/sql/heir-apparent) | SQL | Medium | 2026-12-19 |
 | [Quid Pro Quo](./practice/sql/quid-pro-quo) | SQL | Easy | 2026-12-19 |
 | [The Keyholders](./practice/spark/the-keyholders) | Spark | Easy | 2026-12-18 |
 | [The Keyholders](./practice/sql/the-keyholders) | SQL | Easy | 2026-12-18 |
