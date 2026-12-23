@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [The Second Knock](./practice/spark/the-second-knock) | Spark | Medium | 2026-12-14 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-14 |
 | [Cheapest Cost Per Region](./practice/spark/cheapest-cost-per-region) | Spark | Easy | 2026-12-13 |
-| [Cheapest Cost Per Region](./practice/sql/cheapest-cost-per-region) | SQL | Easy | 2026-12-13 |
+| [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-13 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-11 |
 | [In Good Standing](./practice/sql/in-good-standing) | SQL | Medium | 2026-12-11 |
 | [Name Recognition](./practice/sql/name-recognition) | SQL | Medium | 2026-12-10 |
