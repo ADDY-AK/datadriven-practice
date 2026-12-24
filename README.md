@@ -27,7 +27,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-12-10 |
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-10 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-10 |
-| [iOS Sessions by Device Type](./practice/sql/ios-sessions-by-device-type) | SQL | Easy | 2026-12-09 |
+| [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-12-09 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-09 |
 
 <!-- datadriven:index:end -->
