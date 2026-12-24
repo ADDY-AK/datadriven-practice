@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/global_vale_3176), committ
 | [Expensive Neighbors](./practice/sql/expensive-neighbors) | SQL | Easy | 2026-12-10 |
 | [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-12-10 |
 | [The Pocket Vote](./practice/sql/the-pocket-vote) | SQL | Easy | 2026-12-09 |
-| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-09 |
+| [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-09 |
 
 <!-- datadriven:index:end -->
 
